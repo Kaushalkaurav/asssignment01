@@ -1,0 +1,131 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#eee;
+}
+
+.card{
+    width:1200px;
+    height:700px;
+
+    display:flex;
+
+    position:relative;
+    overflow:hidden;
+
+    border-radius:20px;
+}
+
+/* LEFT */
+.left{
+    width:60%;
+    background:#f7c400;
+
+    position:relative;
+}
+
+.logo{
+    width:150px;
+
+    position:absolute;
+    top:30px;
+    left:40px;
+}
+
+.content{
+    position:absolute;
+
+    left:80px;
+    top:180px;
+
+    width:420px;
+}
+
+.content h4{
+    letter-spacing:8px;
+    margin-bottom:30px;
+}
+
+.content h1{
+    font-size:120px;
+}
+
+.content p{
+    margin-top:20px;
+    line-height:1.8;
+}
+
+.content span{
+    display:block;
+    margin-top:40px;
+    font-size:28px;
+}
+
+.circle{
+    width:250px;
+    height:250px;
+
+    border:20px solid rgba(0,0,0,.05);
+
+    border-radius:50%;
+
+    position:absolute;
+
+    bottom:-80px;
+    left:-50px;
+}
+
+/* RIGHT */
+
+.right{
+    width:40%;
+    background:#f4e6c9;
+
+    position:relative;
+}
+
+.menu{
+    position:absolute;
+
+    top:40px;
+    right:50px;
+
+    font-size:40px;
+}
+
+.pikachu{
+    width:650px;
+
+    position:absolute;
+
+    left:-180px;
+    top:100px;
+}
+
+.dots{
+    position:absolute;
+
+    right:40px;
+    top:300px;
+
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.dots span{
+    width:12px;
+    height:12px;
+
+    background:#f7c400;
+
+    border-radius:50%;
+}
